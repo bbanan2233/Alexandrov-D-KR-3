@@ -2,6 +2,8 @@
 
 **Контрольная работа № 3 по ТИП** · Александров Дмитрий Иванович · ЭФБО-16-25
 
+[Отчёт Word](report/КР3_ЭФБО-16-25_АлександровДИ.docx) · [Скриншоты и вывод запросов](evidence/) · [Проверка в GitHub Actions](https://github.com/bbanan2233/Alexandrov-D-KR-3/actions/runs/49131863983)
+
 Список из 12 задач используется в трёх проектах. В ПР7 React фильтрует данные в памяти браузера. В ПР8 задачи приходят с учебного API. В ПР9 сервер на Node.js и Express обрабатывает запросы GET и POST.
 
 ## Порядок запуска
@@ -30,6 +32,6 @@ npm start
 - [ПР8](practice-08/) · [useTaskData](practice-08/src/hooks/useTaskData.js), [модуль запросов к API](practice-08/src/task-api.js) и [HTTP-клиент](practice-08/src/api-client.js).
 - [ПР9](practice-09/) · [маршруты](practice-09/src/routes.js), [фильтрация](practice-09/src/task-service.js), [валидация](practice-09/src/validation.js) и [страница отправки запросов](practice-09/public/).
 
-`npm test` запускает автоматические проверки в трёх папках. `npm run build` собирает оба приложения React. Команды для раздельного запуска приведены в README каждой практики.
+`npm test` запускает 179 проверок. В ПР7 их 28, в ПР8 — 52, в ПР9 — 99. `npm run build` собирает оба приложения React. Команды для раздельного запуска приведены в README каждой практики.
 
 Проекты основаны на [заготовках курса ТИП](https://github.com/dmgimatdinov/TIP-JS/tree/0f43c218c363131c0b8ebed235873612f7bf803d/practices). Набор данных совпадает с [ПР6 из КР2](https://github.com/bbanan2233/Alexandrov-Dmitriy-EFBO-16-25/blob/9b6c5a442db9f69408bf2e4088b75409613952b8/practice-06/api/data.js).

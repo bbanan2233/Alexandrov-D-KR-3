@@ -1,0 +1,14 @@
+GET http://localhost:5505/api/tasks?completed=true
+HTTP 200 OK
+[
+  { "id": 1, "title": "Изучить функции",
+    "completed": true, "priority": "medium", "categoryId": 1 },
+  { "id": 10, "title": "Оформить README",
+    "completed": true, "priority": "medium", "categoryId": 3 },
+  { "id": 16, "title": "Проверить учебный API",
+    "completed": true, "priority": "high", "categoryId": 2 },
+  { "id": 25, "title": "Исправить обработку ошибок",
+    "completed": true, "priority": "high", "categoryId": 2 },
+  { "id": 31, "title": "Сверить отчёт",
+    "completed": true, "priority": "low", "categoryId": 3 }
+]

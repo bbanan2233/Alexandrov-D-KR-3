@@ -1,0 +1,12 @@
+POST http://localhost:5505/api/tasks
+{"title": "   "}
+HTTP 400 Bad Request
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Проверьте поля задачи.",
+    "details": {
+      "title": "Введите название задачи."
+    }
+  }
+}
