@@ -1,0 +1,37 @@
+* {box-sizing:border-box}
+:root {font:16px/1.5 "Segoe UI", Arial, sans-serif;color:#1b2944;background:#f4f6fb}
+body, h1, h2, p {margin:0}
+main {max-width:1020px;margin:auto;padding:26px}
+h1 {font-size:30px;letter-spacing:-.7px}
+h2 {font-size:18px;margin:0 0 10px}
+section {padding:20px;border-radius:14px;background:white;border:1px solid #dfe5ef;margin:16px 0}
+label {display:block;font-weight:600;margin:8px 0 4px;font-size:15px}
+input, select, button {font:inherit;border:1px solid #cfd7e6;background:white;padding:8px 13px;color:inherit;border-radius:9px;min-height:40px}
+input,select {width:100%;min-width:0}
+button {cursor:pointer;font-weight:600;margin:5px 8px 5px 0}
+button:hover {background:#e8edfe}button:disabled {opacity:.55;cursor:default}
+.primary,button[type=submit] {background:#354cba;color:white;border-color:#354cba}
+:focus-visible {outline:3px solid #7086e3;outline-offset:2px}
+.primary:hover,button[type=submit]:hover {background:#213992}
+.subtitle {margin:5px 0 11px;color:#516079;overflow-wrap:anywhere;font-size:15px}
+.status {display:flex;align-items:center;justify-content:space-between;gap:14px}
+.badge {display:inline-flex;align-items:center;font-size:14px;font-weight:600;border-radius:18px;padding:5px 12px;color:#0c6953;background:#def6ea;white-space:nowrap}
+.badge:before {content:'';background:currentColor;border-radius:50%;width:7px;height:7px;margin-right:8px}
+.badge.loading {background:#e1e9fe;color:#2846b0}.badge.error{background:#ffdfdd}
+.summary {display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;color:#526580;font-size:16px;margin:8px 0}
+.summary b {font-weight:600;color:#273d99}
+fieldset {border:0;padding:0;min-width:0}
+legend {display:none}
+.filters {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:13px}
+.filters h2 {grid-column:1/-1;margin-bottom:0}
+.filters button {grid-column:1/-1;justify-self:start;margin:15px 0 0}
+ul {list-style:none;padding:0;margin:0}
+li {padding:12px 0;overflow-wrap:anywhere}
+li+li {border-top:1px solid #dfe5ef}
+li p {color:#516079;font-size:15px}
+li button {font-size:14px}
+.error, [role=alert] {color:#ac3227}
+[role=alert] {padding:7px 0}
+.cols {display:grid;grid-template-columns:1fr 2fr;gap:16px;align-items:start}
+@media(max-width:750px){main{padding:16px}.cols{display:block}.filters{grid-template-columns:1fr 1fr}.status{flex-wrap:wrap}h1{font-size:24px}.summary{gap:7px 14px}section{padding:14px}}
+@media(max-width:440px){.filters{grid-template-columns:1fr}}

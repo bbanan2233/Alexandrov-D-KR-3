@@ -1,0 +1,13 @@
+{
+  "name": "alexandrov-d-kr-3",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "setup": "npm --prefix practice-07 ci && npm --prefix practice-08 ci && npm --prefix practice-09 ci",
+    "start": "node start.mjs",
+    "test": "npm --prefix practice-07 test && npm --prefix practice-08 test && npm --prefix practice-09 test",
+    "build": "npm --prefix practice-07 run build && npm --prefix practice-08 run build"
+  }
+}
